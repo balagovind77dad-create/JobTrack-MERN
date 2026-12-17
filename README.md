@@ -79,18 +79,62 @@ Tests use `mongodb-memory-server`, so no local database is needed (it downloads 
 
 ## Testing and known limitations
 - Tested: create/validation, list, filter, search (including regex-special characters), stats, update, delete, invalid/missing ids, unknown routes, malformed JSON.
-- Manually tested: _list the UI flows you checked_
+Testing and known limitations
+
+Automated testing:
+
+* 13 backend API tests passed using Jest and Supertest.
+* Tested application creation and validation.
+* Tested listing, filtering and searching.
+* Tested dashboard statistics.
+* Tested application updates and deletion.
+* Tested invalid IDs, missing records and malformed requests.
+
+Manual testing:
+
+* Added new job applications through the React interface.
+* Edited existing application details.
+* Deleted applications.
+* Changed application statuses.
+* Tested company and role search.
+* Tested status filtering.
+* Verified dashboard summary counts.
+
+Known limitations:
+
+* No user authentication or individual accounts.
+* No pagination for large application lists.
+* No automated frontend tests.
+* Designed primarily for individual application tracking.
 - Limitations: no authentication (single shared list), no pagination, no frontend automated tests.
 
 ## AI development experience: Code0
-_Fill this in with your real usage. Keep it honest and specific. Template for each entry:_
 
-### 1. <Task, e.g. Understanding the project structure / writing the Mongoose schema>
-- **What I asked Code0:**
-- **How it helped:**
-- **What I verified myself:** (e.g. read the generated code, ran tests, checked it against the Mongoose docs)
-- **Outcome:**
+AI Development Experience: Code0
 
-### 2. <Task>
-### 3. <Task>
-(Document 3 to 5 tasks in total.)
+Code0, the AI development extension for VS Code, was used during the development of JobTrack to understand the existing project architecture, trace application workflows and review the backend implementation.
+
+Activity 1: Understanding Project Architecture
+
+* What I asked Code0: Analyze the existing JobTrack project architecture.
+* How it helped: Code0 identified the important frontend and backend files, including ApplicationList.jsx, applicationController.js, Application.js, applicationRoutes.js and app.js. It explained how these components interact.
+* What I verified independently: Opened the identified files in VS Code and checked their actual implementation and relationships.
+* Outcome: Gained a clearer understanding of the application’s overall architecture and the responsibilities of individual components.
+
+Activity 2: Understanding the Application Data Flow
+
+* What I asked Code0: Explain how data travels between the React frontend, Express APIs and MongoDB.
+* How it helped: Code0 explained the complete CRUD workflow, from React components through api.js, Express routes, controllers and Mongoose models to MongoDB.
+* What I verified independently: Inspected the corresponding frontend and backend files to understand the API requests, database operations and responses.
+* Outcome: Understood how the frontend communicates with the backend and how application data is created, retrieved, updated and deleted.
+
+Activity 3: Code Review and Testing
+
+* What I asked Code0: Review the JobTrack MERN application and identify areas for improvement.
+* How it helped: Code0 examined the database configuration, error-handling middleware, asynchronous error handling, server entry point and backend tests. It also suggested additional improvements involving rate limiting, request validation, logging and business-logic validation.
+* What I verified independently: Reviewed the relevant implementation and executed the backend test suite using npm test.
+* Outcome: Successfully verified all 13 backend tests. The review also identified additional improvements that could be considered for future development.
+
+Conclusion
+
+Code0 assisted in understanding the existing codebase, following application workflows and reviewing implementation quality. Its suggestions were evaluated against the actual source code, and backend functionality was independently tested before finalizing the project.
