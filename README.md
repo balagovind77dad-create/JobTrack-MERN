@@ -2,7 +2,13 @@
 
 A full-stack web app to track internship and job applications in one place, so nothing falls through the cracks during a busy search.
 
-**Live demo / screenshots:** _add link or images here_
+## Application Screenshots
+
+### Dashboard
+![JobTrack Dashboard](screenshots/dashboard.png)
+
+### Application Management
+![Application Management](screenshots/applications.png)
 
 ## Problem it solves
 Applications end up scattered across emails, spreadsheets and bookmarks. JobTrack keeps company, role, status, date, link and notes together, with search, status filters and a summary of where every application stands.
